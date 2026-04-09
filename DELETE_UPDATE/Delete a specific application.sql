@@ -1,0 +1,1 @@
+DELETE FROM job_applications WHERE id = 999 AND user_id = 1;
